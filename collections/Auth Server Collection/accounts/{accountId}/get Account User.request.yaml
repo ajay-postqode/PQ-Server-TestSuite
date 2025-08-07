@@ -1,0 +1,37 @@
+id: 5ce0efa5-1329-42d1-9401-177386bdc86c
+name: get Account User
+request:
+  url:
+    raw: >-
+      {{baseUrl}}/accounts/{{accountId}}/users?limit=10&page=0&sort=string&order=string
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - users
+    query:
+      - key: limit
+        value: '10'
+        disabled: false
+      - key: page
+        value: '0'
+        disabled: false
+      - key: sort
+        value: string
+        disabled: false
+      - key: order
+        value: string
+        disabled: false
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

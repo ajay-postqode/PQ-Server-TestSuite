@@ -1,0 +1,24 @@
+id: 21df132f-c85e-4e01-9fe8-19c73647d2b5
+name: user Preference
+request:
+  url:
+    raw: '{{baseUrl}}/users/preference'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - preference
+  method: PUT
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "key_0": {}
+      }
+events: []

@@ -1,0 +1,19 @@
+id: ce6b2ebf-8eaf-43a8-9980-33a9c0bc4cb0
+name: invite From Link
+request:
+  url:
+    raw: '{{baseUrl}}/verify/invited-user-link?token_id=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - verify
+      - invited-user-link
+    query:
+      - key: token_id
+        value: string
+        disabled: false
+  method: GET
+  headers: []
+  body:
+    mode: none
+events: []

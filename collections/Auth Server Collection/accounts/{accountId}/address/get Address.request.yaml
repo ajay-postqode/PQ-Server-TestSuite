@@ -1,0 +1,23 @@
+id: 0b2b87b9-deb8-4a23-bccc-c55bd2a3c50f
+name: get Address
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/address'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - address
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

@@ -1,0 +1,23 @@
+id: 5ef5fc83-8d44-44fc-9ed8-7549d9971ec2
+name: is Customer Exists
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/customer-exists'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - customer-exists
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

@@ -1,0 +1,18 @@
+id: 713df6bf-f454-4129-94de-e3822536e42c
+name: enable
+request:
+  url:
+    raw: '{{baseUrl}}/roles/{{roleId}}/enable'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - roles
+      - '{{roleId}}'
+      - enable
+  method: PUT
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

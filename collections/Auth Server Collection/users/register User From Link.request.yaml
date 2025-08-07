@@ -1,0 +1,30 @@
+id: 4c322c8b-3051-4145-a19e-c7bc9040d03c
+name: register User From Link
+request:
+  url:
+    raw: '{{baseUrl}}/users/invited-user-link?token_id=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - invited-user-link
+    query:
+      - key: token_id
+        value: string
+        disabled: false
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "email": "string",
+        "password": "string",
+        "name": "string"
+      }
+events: []

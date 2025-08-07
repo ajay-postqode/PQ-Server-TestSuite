@@ -1,0 +1,23 @@
+id: 5140acf1-6062-425d-b199-7267e76683b5
+name: invite User Link
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/invite-user-link'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - invite-user-link
+  method: POST
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

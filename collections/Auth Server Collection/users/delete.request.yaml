@@ -1,0 +1,16 @@
+id: 3b6ad269-92e4-4497-ae6d-42b97e055ba1
+name: delete
+request:
+  url:
+    raw: '{{baseUrl}}/users'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+  method: DELETE
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

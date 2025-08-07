@@ -1,0 +1,23 @@
+id: a5e85d78-3c97-47c8-8a81-a1209165a165
+name: create Sample Project
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/sample-team'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - sample-team
+  method: POST
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

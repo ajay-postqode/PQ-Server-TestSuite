@@ -1,0 +1,27 @@
+id: cd559dc6-3348-4993-b171-17ac6195a33a
+name: login User
+request:
+  url:
+    raw: '{{baseUrl}}/oauth/token?email=string&password=string&authenticate=strin'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - oauth
+      - token
+    query:
+      - key: email
+        value: string
+        disabled: false
+      - key: password
+        value: string
+        disabled: false
+      - key: authenticate
+        value: strin
+        disabled: false
+  method: POST
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

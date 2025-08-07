@@ -1,0 +1,32 @@
+id: bbb49c37-4b51-4f89-b629-a7bc41dd34d9
+name: update 1
+request:
+  url:
+    raw: '{{baseUrl}}/roles/{{roleId}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - roles
+      - '{{roleId}}'
+  method: PUT
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "name": "string",
+        "display_name": "string",
+        "description": "s",
+        "permission_ids": [
+          1620,
+          2970
+        ],
+        "account_id": "string",
+        "role_level": "PROJECT"
+      }
+events: []

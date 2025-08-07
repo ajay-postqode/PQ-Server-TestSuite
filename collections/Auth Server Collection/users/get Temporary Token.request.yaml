@@ -1,0 +1,25 @@
+id: 52f919e9-1716-4ddc-b4b0-c5f1d0f6b303
+name: get Temporary Token
+request:
+  url:
+    raw: '{{baseUrl}}/users/exchange-token'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - exchange-token
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "temporary_token": "string",
+        "refresh_token": "string"
+      }
+events: []

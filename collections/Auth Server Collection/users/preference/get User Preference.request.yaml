@@ -1,0 +1,17 @@
+id: 1d09aab3-da49-4d12-8d41-c7ba4d8b8505
+name: get User Preference
+request:
+  url:
+    raw: '{{baseUrl}}/users/preference'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - preference
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

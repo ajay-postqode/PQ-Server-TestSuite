@@ -1,0 +1,35 @@
+id: 9916924f-695a-40e3-8fc5-d93bf9913f7b
+name: update 2
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{id}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{id}}'
+  method: PUT
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "name": "h- 8J0E u　",
+        "description": "string",
+        "domain": [
+          "string",
+          "string"
+        ],
+        "time_zone": "string"
+      }
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

@@ -1,0 +1,17 @@
+id: 73b19d50-65c9-43ad-b99d-5a611f4545d4
+name: get 3
+request:
+  url:
+    raw: '{{baseUrl}}/users/{{id}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - '{{id}}'
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

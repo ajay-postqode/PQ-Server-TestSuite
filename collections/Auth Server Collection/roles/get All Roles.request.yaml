@@ -1,0 +1,17 @@
+id: 6ff0e330-0898-4b6e-9271-b108ab99625b
+name: get All Roles
+request:
+  url:
+    raw: '{{baseUrl}}/roles/all'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - roles
+      - all
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

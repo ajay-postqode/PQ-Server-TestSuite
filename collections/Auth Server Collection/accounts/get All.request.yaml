@@ -1,0 +1,34 @@
+id: a30d3ed0-15e7-4a4b-95c0-8d10ce462a2f
+name: get All
+request:
+  url:
+    raw: '{{baseUrl}}/accounts?limit=10&page=0&sort=string&order=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+    query:
+      - key: limit
+        value: '10'
+        disabled: false
+      - key: page
+        value: '0'
+        disabled: false
+      - key: sort
+        value: string
+        disabled: false
+      - key: order
+        value: string
+        disabled: false
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

@@ -1,0 +1,38 @@
+id: f085b029-57a6-48b5-ad61-c8157fe84984
+name: invite User
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/invite-user'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - invite-user
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "email": [
+          "string",
+          "string"
+        ],
+        "user_id": "string",
+        "account_id": "string",
+        "account_name": "string",
+        "user_name": "string",
+        "invited_by": "string"
+      }
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

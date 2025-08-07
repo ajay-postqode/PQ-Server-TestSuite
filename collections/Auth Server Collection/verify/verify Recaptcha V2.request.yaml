@@ -1,0 +1,21 @@
+id: 84467fe5-b591-4e52-adb5-7703052ef641
+name: verify Recaptcha V2
+request:
+  url:
+    raw: '{{baseUrl}}/verify/recaptcha-v2?g-recaptcha-response=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - verify
+      - recaptcha-v2
+    query:
+      - key: g-recaptcha-response
+        value: string
+        disabled: false
+  method: POST
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

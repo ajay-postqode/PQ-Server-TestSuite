@@ -1,0 +1,36 @@
+id: bda343bb-25e0-44ac-9a2a-ba96b4f72abb
+name: get All Teams
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{id}}/teams?limit=10&page=0&sort=string&order=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{id}}'
+      - teams
+    query:
+      - key: limit
+        value: '10'
+        disabled: false
+      - key: page
+        value: '0'
+        disabled: false
+      - key: sort
+        value: string
+        disabled: false
+      - key: order
+        value: string
+        disabled: false
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

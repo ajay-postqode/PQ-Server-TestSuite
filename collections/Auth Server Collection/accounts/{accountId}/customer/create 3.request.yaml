@@ -1,0 +1,49 @@
+id: 259c8eb7-3cb8-431e-af9d-787b2fb61c0a
+name: create 3
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/customer'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - customer
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "id": "string",
+        "first_name": "string",
+        "last_name": "string",
+        "email": "string",
+        "locale": "string",
+        "billing_address": {
+          "id": "string",
+          "first_name": "string",
+          "last_name": "string",
+          "email": "string",
+          "company": "st",
+          "phone": "string",
+          "line1": "string",
+          "city": "string",
+          "state_code": "string",
+          "state": "string",
+          "country": "string",
+          "zip": "string"
+        },
+        "account_id": "string"
+      }
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

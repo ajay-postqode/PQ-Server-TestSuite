@@ -1,0 +1,21 @@
+id: f16c9be2-6826-4523-936f-a0d8d01206a3
+name: check Email Exists
+request:
+  url:
+    raw: '{{baseUrl}}/users/check-email?email=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - check-email
+    query:
+      - key: email
+        value: string
+        disabled: false
+  method: POST
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

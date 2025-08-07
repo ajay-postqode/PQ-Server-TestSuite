@@ -1,0 +1,23 @@
+id: 9015a8a2-26f8-4f72-853d-58e5f2e9d2c2
+name: update User
+request:
+  url:
+    raw: '{{baseUrl}}/users'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+  method: PUT
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "name": "string"
+      }
+events: []

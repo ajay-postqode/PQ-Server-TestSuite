@@ -1,0 +1,20 @@
+id: 3d6e8efc-746b-40da-a6df-e635672b1edb
+name: email Verify Token
+request:
+  url:
+    raw: '{{baseUrl}}/verify?token_id=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - verify
+    query:
+      - key: token_id
+        value: string
+        disabled: false
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

@@ -1,0 +1,31 @@
+id: 433314b9-cd5f-4c83-b37a-03de1c0f4e02
+name: update Project User Role 1
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/user'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - user
+  method: PUT
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "role_id": 2717,
+        "user_id": "string"
+      }
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

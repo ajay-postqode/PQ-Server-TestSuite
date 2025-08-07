@@ -1,0 +1,17 @@
+id: b798e753-d17d-479c-81d9-ae7fa4744215
+name: log Out
+request:
+  url:
+    raw: '{{baseUrl}}/oauth/logout'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - oauth
+      - logout
+  method: POST
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

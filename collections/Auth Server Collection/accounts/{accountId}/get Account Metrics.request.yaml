@@ -1,0 +1,23 @@
+id: ffdbfe4c-0139-4d95-9537-7f4cfbb3fd76
+name: get Account Metrics
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/account-metrics'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - account-metrics
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

@@ -1,0 +1,33 @@
+id: c4b84f39-fa87-4bcf-b263-919d535130a9
+name: configurations
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/configurations'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - configurations
+  method: PUT
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "configurations": {
+          "key_0": {},
+          "key_1": {}
+        }
+      }
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

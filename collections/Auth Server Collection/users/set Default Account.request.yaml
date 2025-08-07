@@ -1,0 +1,18 @@
+id: 48d90bb3-ba77-4662-98fe-edab0b326b1e
+name: set Default Account
+request:
+  url:
+    raw: '{{baseUrl}}/users/default-account/{{accountId}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - default-account
+      - '{{accountId}}'
+  method: POST
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

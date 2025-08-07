@@ -1,0 +1,24 @@
+id: ae0f0426-d43f-4f5d-b7a6-697e7d2e4746
+name: delete User From Account For Admin
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/user/{{userId}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - user
+      - '{{userId}}'
+  method: DELETE
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

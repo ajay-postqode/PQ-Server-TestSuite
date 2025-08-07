@@ -1,0 +1,18 @@
+id: 608b8aff-7002-48e1-8a55-7f2e7bf4c2a1
+name: get User Dashboard
+request:
+  url:
+    raw: '{{baseUrl}}/teams/{{teamId}}/dashboard'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - teams
+      - '{{teamId}}'
+      - dashboard
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

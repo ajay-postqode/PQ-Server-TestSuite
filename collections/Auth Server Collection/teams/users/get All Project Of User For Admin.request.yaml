@@ -1,0 +1,32 @@
+id: ca3df9d9-2f77-4ed5-a21d-e30758ffcdad
+name: get All Project Of User For Admin
+request:
+  url:
+    raw: >-
+      {{baseUrl}}/teams/users/{{userId}}?limit=10&page=0&sort=string&order=string
+    host:
+      - '{{baseUrl}}'
+    path:
+      - teams
+      - users
+      - '{{userId}}'
+    query:
+      - key: limit
+        value: '10'
+        disabled: false
+      - key: page
+        value: '0'
+        disabled: false
+      - key: sort
+        value: string
+        disabled: false
+      - key: order
+        value: string
+        disabled: false
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

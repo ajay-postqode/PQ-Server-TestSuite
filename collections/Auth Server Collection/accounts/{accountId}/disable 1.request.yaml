@@ -1,0 +1,23 @@
+id: 114197b3-088e-483f-835a-27b348c09afd
+name: disable 1
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/disable'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - disable
+  method: POST
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

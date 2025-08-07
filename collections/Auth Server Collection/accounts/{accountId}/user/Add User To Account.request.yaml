@@ -1,0 +1,39 @@
+id: eebecbec-fed3-4204-b33b-8316c6f6cbad
+name: Add User To Account
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/user'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - user
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "user_id": [
+          {
+            "role_id": 2642,
+            "user_id": "string"
+          },
+          {
+            "role_id": 1196,
+            "user_id": "string"
+          }
+        ]
+      }
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

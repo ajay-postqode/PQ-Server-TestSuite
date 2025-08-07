@@ -1,0 +1,18 @@
+id: c69ab82c-a944-46f0-baaf-3d88d407669e
+name: disable
+request:
+  url:
+    raw: '{{baseUrl}}/roles/{{roleId}}/disable'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - roles
+      - '{{roleId}}'
+      - disable
+  method: PUT
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

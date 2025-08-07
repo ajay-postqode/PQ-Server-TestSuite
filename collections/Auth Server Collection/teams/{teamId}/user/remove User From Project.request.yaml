@@ -1,0 +1,19 @@
+id: 8580e71e-ffde-4367-be1f-c81e9f286d9c
+name: remove User From Project
+request:
+  url:
+    raw: '{{baseUrl}}/teams/{{teamId}}/user/{{userId}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - teams
+      - '{{teamId}}'
+      - user
+      - '{{userId}}'
+  method: DELETE
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

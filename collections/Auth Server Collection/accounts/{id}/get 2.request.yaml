@@ -1,0 +1,22 @@
+id: aa694004-7575-43ad-bd50-cec67a6b037d
+name: get 2
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{id}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{id}}'
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

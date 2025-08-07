@@ -1,0 +1,17 @@
+id: df12a04b-2ee5-4eea-9f6a-f064ecc6d5da
+name: get 4
+request:
+  url:
+    raw: '{{baseUrl}}/permission/{{roleId}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - permission
+      - '{{roleId}}'
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

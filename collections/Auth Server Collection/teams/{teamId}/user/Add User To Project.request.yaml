@@ -1,0 +1,34 @@
+id: b08f1387-cb5e-449b-a58b-0fec78fc40ae
+name: Add User To Project
+request:
+  url:
+    raw: '{{baseUrl}}/teams/{{teamId}}/user'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - teams
+      - '{{teamId}}'
+      - user
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "user_id": [
+          {
+            "role_id": 3226,
+            "user_id": "string"
+          },
+          {
+            "role_id": 7423,
+            "user_id": "string"
+          }
+        ]
+      }
+events: []

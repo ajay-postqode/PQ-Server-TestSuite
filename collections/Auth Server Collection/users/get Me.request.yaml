@@ -1,0 +1,17 @@
+id: 57e86410-012b-4a16-82fe-799aabd1479c
+name: get Me
+request:
+  url:
+    raw: '{{baseUrl}}/users/me'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - me
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

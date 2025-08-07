@@ -1,0 +1,26 @@
+id: 8fce643c-280f-4e61-a262-5f5c13c236a6
+name: create
+request:
+  url:
+    raw: '{{baseUrl}}/teams'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - teams
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "account_id": "string",
+        "name": "string",
+        "description": "string",
+        "visibility": "ORGANIZATIONAL"
+      }
+events: []

@@ -1,0 +1,30 @@
+id: 4584173e-3484-4fc0-8d0c-ed47700f34fe
+name: transfer Ownership
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/transfer-account-ownership'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - transfer-account-ownership
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "user_id": "string"
+      }
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

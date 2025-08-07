@@ -1,0 +1,17 @@
+id: 076a4737-3b00-4044-be4d-204b13567409
+name: get 1
+request:
+  url:
+    raw: '{{baseUrl}}/roles/{{roleId}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - roles
+      - '{{roleId}}'
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

@@ -1,0 +1,19 @@
+id: 44f45838-861e-4bd3-a0fe-5cc2bf280d88
+name: invite User Verify Token
+request:
+  url:
+    raw: '{{baseUrl}}/verify/register-invited-user?token_id=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - verify
+      - register-invited-user
+    query:
+      - key: token_id
+        value: string
+        disabled: false
+  method: GET
+  headers: []
+  body:
+    mode: none
+events: []

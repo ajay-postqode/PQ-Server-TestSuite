@@ -1,0 +1,30 @@
+id: b0082520-f8cd-4d6f-9f6d-fde984730de5
+name: update User Dashboard 1
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/dashboard'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - dashboard
+  method: PUT
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "key_0": {}
+      }
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

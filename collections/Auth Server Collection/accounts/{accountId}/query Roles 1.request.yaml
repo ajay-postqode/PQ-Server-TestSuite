@@ -1,0 +1,37 @@
+id: 6b12176a-bca7-49b9-9314-29dc898de10e
+name: query Roles 1
+request:
+  url:
+    raw: >-
+      {{baseUrl}}/accounts/{{accountId}}/roles?limit=10&page=0&sort=string&order=string
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - roles
+    query:
+      - key: limit
+        value: '10'
+        disabled: false
+      - key: page
+        value: '0'
+        disabled: false
+      - key: sort
+        value: string
+        disabled: false
+      - key: order
+        value: string
+        disabled: false
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

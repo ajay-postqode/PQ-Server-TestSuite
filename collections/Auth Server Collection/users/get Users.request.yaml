@@ -1,0 +1,27 @@
+id: 1b2043ba-187c-41bf-b76e-7e3b13194185
+name: get Users
+request:
+  url:
+    raw: '{{baseUrl}}/users/list'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - list
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "user_id": [
+          "string",
+          "string"
+        ]
+      }
+events: []

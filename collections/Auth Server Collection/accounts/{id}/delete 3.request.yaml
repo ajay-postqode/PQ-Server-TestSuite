@@ -1,0 +1,22 @@
+id: 632b1b03-5c20-4fa7-95a5-6d23cd93e8b0
+name: delete 3
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{id}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{id}}'
+  method: DELETE
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

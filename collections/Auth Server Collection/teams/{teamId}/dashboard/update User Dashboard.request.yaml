@@ -1,0 +1,25 @@
+id: 60b1dc27-7b5b-4bb7-91dd-6c22d19cc5ae
+name: update User Dashboard
+request:
+  url:
+    raw: '{{baseUrl}}/teams/{{teamId}}/dashboard'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - teams
+      - '{{teamId}}'
+      - dashboard
+  method: PUT
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "key_0": {}
+      }
+events: []

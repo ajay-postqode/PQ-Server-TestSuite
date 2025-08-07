@@ -1,0 +1,32 @@
+id: c67d5e5b-9499-4037-a2d9-59d8bcd51ede
+name: get Team User
+request:
+  url:
+    raw: >-
+      {{baseUrl}}/teams/{{teamId}}/users?limit=10&page=0&sort=string&order=string
+    host:
+      - '{{baseUrl}}'
+    path:
+      - teams
+      - '{{teamId}}'
+      - users
+    query:
+      - key: limit
+        value: '10'
+        disabled: false
+      - key: page
+        value: '0'
+        disabled: false
+      - key: sort
+        value: string
+        disabled: false
+      - key: order
+        value: string
+        disabled: false
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

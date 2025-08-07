@@ -1,0 +1,34 @@
+id: 7401855e-20ed-47c9-9dcd-36b7686fe6d5
+name: create 2
+request:
+  url:
+    raw: '{{baseUrl}}/accounts'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "name": "h- 8J0E u　",
+        "description": "string",
+        "domain": [
+          "string",
+          "string"
+        ],
+        "time_zone": "string"
+      }
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

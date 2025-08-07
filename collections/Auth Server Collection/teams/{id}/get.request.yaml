@@ -1,0 +1,17 @@
+id: 0cc734bc-d1db-41c7-a52d-a382d5285bb8
+name: get
+request:
+  url:
+    raw: '{{baseUrl}}/teams/{{id}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - teams
+      - '{{id}}'
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

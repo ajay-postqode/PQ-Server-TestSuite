@@ -1,0 +1,23 @@
+id: d4d09b06-c487-462f-a22d-2414c97758b5
+name: enable 1
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/enable'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - enable
+  method: POST
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

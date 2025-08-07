@@ -1,0 +1,22 @@
+id: 424733e3-3da1-41bd-8e0d-34a9595f1048
+name: update Profile Pic 1
+request:
+  url:
+    raw: '{{baseUrl}}/users/profile'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - profile
+  method: PUT
+  headers:
+    - key: Content-Type
+      value: multipart/form-data
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: formdata
+    formdata:
+      - key: file
+        type: file
+events: []

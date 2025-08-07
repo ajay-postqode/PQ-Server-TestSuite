@@ -1,0 +1,30 @@
+id: 08a3f541-27c9-40a8-909a-92a2dad4c746
+name: register
+request:
+  url:
+    raw: '{{baseUrl}}/users/register-invited-user?token_id=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - register-invited-user
+    query:
+      - key: token_id
+        value: string
+        disabled: false
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "email": "string",
+        "password": "string",
+        "name": "string"
+      }
+events: []

@@ -1,0 +1,17 @@
+id: a56d9fb4-42bc-41d4-b32b-b670f5991086
+name: delete 1
+request:
+  url:
+    raw: '{{baseUrl}}/teams/{{id}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - teams
+      - '{{id}}'
+  method: DELETE
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

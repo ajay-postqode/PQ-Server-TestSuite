@@ -1,0 +1,35 @@
+id: d971e76f-404e-43cc-a80a-1df511e3b436
+name: get All Accounts Of User
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/users?limit=10&page=0&sort=string&order=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - users
+    query:
+      - key: limit
+        value: '10'
+        disabled: false
+      - key: page
+        value: '0'
+        disabled: false
+      - key: sort
+        value: string
+        disabled: false
+      - key: order
+        value: string
+        disabled: false
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

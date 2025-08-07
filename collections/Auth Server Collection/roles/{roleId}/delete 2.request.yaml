@@ -1,0 +1,17 @@
+id: 03d54ad8-c83a-411d-99ea-99e7aa946eb8
+name: delete 2
+request:
+  url:
+    raw: '{{baseUrl}}/roles/{{roleId}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - roles
+      - '{{roleId}}'
+  method: DELETE
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

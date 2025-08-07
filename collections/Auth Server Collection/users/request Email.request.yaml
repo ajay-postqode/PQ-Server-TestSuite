@@ -1,0 +1,18 @@
+id: 1f1565b1-29e2-409b-971a-34b34f65e980
+name: request Email
+request:
+  url:
+    raw: '{{baseUrl}}/users/request-email/{{email}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - request-email
+      - '{{email}}'
+  method: POST
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

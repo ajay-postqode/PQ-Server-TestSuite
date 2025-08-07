@@ -1,0 +1,29 @@
+id: 985436fa-40c2-4f12-8435-4cfcecab4c50
+name: query Roles
+request:
+  url:
+    raw: '{{baseUrl}}/permission?limit=1000&page=0&sort=string&order=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - permission
+    query:
+      - key: limit
+        value: '1000'
+        disabled: false
+      - key: page
+        value: '0'
+        disabled: false
+      - key: sort
+        value: string
+        disabled: false
+      - key: order
+        value: string
+        disabled: false
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

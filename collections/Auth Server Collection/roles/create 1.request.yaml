@@ -1,0 +1,31 @@
+id: 644911eb-2b1f-405c-bf9b-7c334c2fef93
+name: create 1
+request:
+  url:
+    raw: '{{baseUrl}}/roles'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - roles
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "name": "string",
+        "display_name": "string",
+        "description": "s",
+        "permission_ids": [
+          1620,
+          2970
+        ],
+        "account_id": "string",
+        "role_level": "PROJECT"
+      }
+events: []

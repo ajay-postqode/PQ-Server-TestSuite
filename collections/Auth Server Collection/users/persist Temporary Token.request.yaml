@@ -1,0 +1,25 @@
+id: 6df49bd7-fe39-471c-8200-0b5dd3049c7e
+name: persist Temporary Token
+request:
+  url:
+    raw: '{{baseUrl}}/users/persist-token'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - users
+      - persist-token
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "temporary_token": "string",
+        "refresh_token": "string"
+      }
+events: []

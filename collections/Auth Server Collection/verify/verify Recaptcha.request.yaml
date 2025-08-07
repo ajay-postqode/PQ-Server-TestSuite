@@ -1,0 +1,21 @@
+id: 964abaf8-f98a-4af7-bc6d-d2d2059c5b85
+name: verify Recaptcha
+request:
+  url:
+    raw: '{{baseUrl}}/verify/recaptcha?g-recaptcha-response=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - verify
+      - recaptcha
+    query:
+      - key: g-recaptcha-response
+        value: string
+        disabled: false
+  method: POST
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

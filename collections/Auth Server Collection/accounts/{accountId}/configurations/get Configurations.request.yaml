@@ -1,0 +1,23 @@
+id: a9d7fb94-714a-4b8e-9b55-941379c58260
+name: get Configurations
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/configurations'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - configurations
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

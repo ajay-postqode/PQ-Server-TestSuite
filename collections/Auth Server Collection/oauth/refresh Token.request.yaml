@@ -1,0 +1,26 @@
+id: 6107be39-d2cd-4be0-86bf-e67f78e41223
+name: refresh Token
+request:
+  url:
+    raw: '{{baseUrl}}/oauth/refresh-token'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - oauth
+      - refresh-token
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "refresh_token": "string",
+        "client_id": "string",
+        "principal_name": "string"
+      }
+events: []

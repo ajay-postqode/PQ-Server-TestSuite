@@ -1,0 +1,26 @@
+id: ed88b306-384b-4ca7-817b-0962aab323a7
+name: update Project User Role
+request:
+  url:
+    raw: '{{baseUrl}}/teams/{{teamId}}/user'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - teams
+      - '{{teamId}}'
+      - user
+  method: PUT
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "role_id": 2717,
+        "user_id": "string"
+      }
+events: []

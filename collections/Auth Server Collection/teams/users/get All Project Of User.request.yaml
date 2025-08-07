@@ -1,0 +1,30 @@
+id: 486ce448-5209-403e-ac6e-3a4ee69ee480
+name: get All Project Of User
+request:
+  url:
+    raw: '{{baseUrl}}/teams/users?limit=10&page=0&sort=string&order=string'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - teams
+      - users
+    query:
+      - key: limit
+        value: '10'
+        disabled: false
+      - key: page
+        value: '0'
+        disabled: false
+      - key: sort
+        value: string
+        disabled: false
+      - key: order
+        value: string
+        disabled: false
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+events: []

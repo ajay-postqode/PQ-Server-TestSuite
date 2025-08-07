@@ -1,0 +1,23 @@
+id: 8806ee56-22f4-4e42-9054-b8accdf1f12e
+name: get User Dashboard 1
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/dashboard'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - dashboard
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

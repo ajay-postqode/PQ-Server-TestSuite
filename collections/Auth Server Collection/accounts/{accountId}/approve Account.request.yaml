@@ -1,0 +1,23 @@
+id: d3a6a3ae-e30c-4d88-b057-ba0e0e3cb1dc
+name: approve Account
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/approve-account'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - approve-account
+  method: POST
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []

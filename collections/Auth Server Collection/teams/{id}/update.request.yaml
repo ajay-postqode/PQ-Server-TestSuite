@@ -1,0 +1,27 @@
+id: 87402c6b-1163-40d7-849a-205afec9b573
+name: update
+request:
+  url:
+    raw: '{{baseUrl}}/teams/{{id}}'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - teams
+      - '{{id}}'
+  method: PUT
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: raw
+    modeOfBody: JSON
+    raw: |-
+      {
+        "account_id": "string",
+        "name": "string",
+        "description": "string",
+        "visibility": "ORGANIZATIONAL"
+      }
+events: []

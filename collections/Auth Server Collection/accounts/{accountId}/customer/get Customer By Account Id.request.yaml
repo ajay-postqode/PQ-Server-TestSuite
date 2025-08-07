@@ -1,0 +1,23 @@
+id: f297e43d-919e-413f-85e2-0c1c90069851
+name: get Customer By Account Id
+request:
+  url:
+    raw: '{{baseUrl}}/accounts/{{accountId}}/customer'
+    host:
+      - '{{baseUrl}}'
+    path:
+      - accounts
+      - '{{accountId}}'
+      - customer
+  method: GET
+  headers:
+    - key: Accept
+      value: '*/*'
+  body:
+    mode: none
+  auth:
+    type: basic
+    basic:
+      username: '{{basicAuthUsername}}'
+      password: '{{basicAuthPassword}}'
+events: []
